@@ -1,0 +1,285 @@
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #000;
+  color: #fff;
+}
+
+/* Header */
+.header {
+  width: 100%;
+  height: 90vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+   url('netflix-img/images/header-image.png') no-repeat center center/cover;
+  padding: 20px 8%;
+  position: relative;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  width: 150px;
+}
+
+nav button {
+  background: #e50914;
+  border: none;
+  color: white;
+  padding: 7px 20px;
+  font-size: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-left: 15px;
+}
+
+.image-btn {
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+  padding: 6px 15px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.image-btn img {
+  width: 10px;
+  margin-left: 8px;
+}
+
+.header-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  max-width: 700px;
+}
+
+.header-content h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.header-content h3 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.header-content p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+.sign {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.sign input {
+  padding: 15px;
+  font-size: 1rem;
+  width: 60%;
+  max-width: 400px;
+  border: none;
+  outline: none;
+  margin-right: 10px;
+}
+
+.sign button {
+  padding: 15px 25px;
+  background: #e50914;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+/* Features Section */
+.features {
+  padding: 50px 8%;
+  background: black;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin: 50px 0;
+}
+
+.text-col,
+.img-col {
+  flex: 1;
+  min-width: 300px;
+  padding: 20px;
+}
+
+.text-col h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.text-col p {
+  font-size: 1.2rem;
+  line-height: 1.5;
+}
+
+.img-col img {
+  width: 100%;
+}
+
+/* FAQ Section */
+.faq {
+  padding: 50px 8%;
+  background: #000;
+  text-align: center;
+}
+
+.faq h2 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+/* Accordion Styles */
+.accordion {
+  list-style: none;
+  max-width: 800px;
+  margin: auto;
+  text-align: left;
+}
+
+.accordion li {
+  margin-bottom: 10px;
+  background: #303030;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.accordion input {
+  display: none;
+}
+
+.accordion label {
+  display: block;
+  font-size: 1.2rem;
+  padding: 20px;
+  cursor: pointer;
+  background: #303030;
+  position: relative;
+}
+
+.accordion label::after {
+  content: '+';
+  position: absolute;
+  right: 20px;
+  font-size: 24px;
+}
+
+.accordion input:checked + label::after {
+  content: '-';
+}
+
+.faq-content {
+  max-height: 0;
+  overflow: hidden;
+  background: #303030;
+  padding: 0 20px;
+  transition: max-height 0.4s ease, padding 0.3s ease;
+}
+
+.accordion input:checked + label + .faq-content {
+  max-height: 500px;
+  padding: 20px;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .header-content h1 {
+    font-size: 2rem;
+  }
+
+  .header-content h3 {
+    font-size: 1.2rem;
+  }
+
+  .sign {
+    flex-direction: column;
+  }
+
+  .sign input,
+  .sign button {
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  .row {
+    flex-direction: column;
+  }
+
+  .faq.sign{
+    max-width: 600px;
+  }
+
+  .footer {
+  background-color: #111;
+  color: #757575;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer h2 {
+  color: #fff;
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.footer .row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.footer .col {
+  flex: 1 1 200px;
+  margin-bottom: 20px;
+}
+
+.footer .col a {
+  display: block;
+  color: #757575;
+  text-decoration: none;
+  margin-bottom: 10px;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.footer .col a:hover {
+  color: #fff;
+}
+
+/* Responsive (Mobile) */
+@media (max-width: 768px) {
+  .footer .row {
+    flex-direction: column;
+  }
+
+  .footer .col {
+    margin-bottom: 30px;
+  }
+}
+
+}
